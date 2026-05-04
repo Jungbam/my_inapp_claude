@@ -1,0 +1,19 @@
+{
+  "name": "my-inapp-claude",
+  "owner": {
+    "name": "ezarJB",
+    "email": "hoyoung.jung@ezar.co.kr"
+  },
+  "metadata": {
+    "description": "인앱(WebView 기반 하이브리드) 개발 특화 Claude Code 플러그인 마켓플레이스 — 조직도 기반 + iOS/Android 호환성·브리지·모바일 성능/UX 전문 에이전트",
+    "version": "0.1.0",
+    "pluginRoot": "./plugins"
+  },
+  "plugins": [
+    {
+      "name": "bams-plugin",
+      "source": "./plugins/bams-plugin",
+      "description": "인앱 개발 조직도 기반 통합 플러그인 — 5부서 + 모바일 호환성/브리지/성능/UX 5개 특화 에이전트"
+    }
+  ]
+}

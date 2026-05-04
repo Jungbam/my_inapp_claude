@@ -1,0 +1,41 @@
+.env
+node_modules/
+browse/dist/
+bin/gstack-global-discover
+.gstack/
+.claude/skills/
+.claude/settings.json
+.agents/
+.context/
+.gstack-worktrees/
+/tmp/
+*.log
+bun.lock
+*.bun-build
+.env
+.env.local
+.env.*
+!.env.example
+supabase/.temp/
+
+# .crew runtime artifacts (프로젝트별 로컬 데이터, 런타임 생성)
+.crew/artifacts/
+.crew/board.md
+.crew/history.md
+.crew/gotchas.md
+.crew/*.lock
+.crew/db/
+.crew/memory/
+.crew/references/
+.crew/skills/
+.crew/sprints/
+
+# bams-viz build output
+plugins/bams-plugin/tools/bams-viz/.next/
+plugins/bams-plugin/tools/bams-viz/node_modules/
+plugins/bams-plugin/tools/bams-viz/package-lock.json
+
+# SQLite DB
+bams.db
+bams.db-shm
+bams.db-wal
